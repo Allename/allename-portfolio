@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Script from "next/script"
+import LoaderQuote from "./LoaderQuote"
 
 const A = "/moonlight"
 
@@ -119,6 +120,7 @@ export default function Moonlight() {
       <div className="loader" aria-hidden="true">
         <Image src={`${A}/images/itachi.gif`} alt="" width={212} height={480} style={{ width: "auto" }} unoptimized />
         <div></div>
+        <LoaderQuote />
       </div>
 
       <div className="bar" id="top">
