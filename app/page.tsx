@@ -1,5 +1,5 @@
-import Moonlight from "@/components/moonlight/Moonlight"
+import HomePage from "@/components/moonlight/HomePage"
 
 export default function Home() {
-  return <Moonlight />
+  return <HomePage />
 }

@@ -818,25 +818,6 @@ void main() {
     return () => eye.removeEventListener("click", press);
   }
 
-  // ../../../tmp/entry3.ts
-  var $ = (q) => document.querySelector(q);
-  mountSound($(".snd"));
-  mountEye($(".eye"));
-  mountHero($(".hero"));
-  mountIris($(".work"));
-  var views = [...document.querySelectorAll("[data-view]")];
-  var names = views.map((v) => v.dataset.view);
-  function show() {
-    const page = location.hash.slice(1) || "home";
-    if (!names.includes(page)) return;
-    views.forEach((v) => v.hidden = v.dataset.view !== page);
-    document.querySelectorAll(".bar a").forEach((a) => {
-      if (a.getAttribute("href") === "#" + page) a.setAttribute("aria-current", "page");
-      else a.removeAttribute("aria-current");
-    });
-    scrollTo({ top: 0, behavior: "instant" });
-    dispatchEvent(new Event("resize"));
-  }
-  addEventListener("hashchange", show);
-  show();
+  window.moonlight = { mountSound, mountEye, mountHero, mountIris };
+  window.dispatchEvent(new Event("moonlight-ready"));
 })();
