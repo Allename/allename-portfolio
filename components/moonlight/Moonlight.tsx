@@ -117,7 +117,7 @@ export default function Moonlight() {
   return (
     <>
       <div className="loader" aria-hidden="true">
-        <Image src={`${A}/images/itachi.gif`} alt="" width={212} height={480} unoptimized />
+        <Image src={`${A}/images/itachi.gif`} alt="" width={212} height={480} style={{ width: "auto" }} unoptimized />
         <div></div>
       </div>
 
