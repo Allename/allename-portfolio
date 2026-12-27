@@ -192,7 +192,7 @@ export default function Hero() {
             href="mailto:allename.dev@gmail.com"
             className="flex w-fit items-center gap-2 px-6 py-3 rounded bg-[var(--accent-red)] text-white text-sm shadow-[0_0_24px_rgba(201,42,51,0.3)] hover:bg-[#e03e48] transition-all duration-200"
           >
-            Let's work
+            Let&apos;s work
           </motion.a>
 
           {/* Social links: icon-only on mobile, numbered labels on desktop */}
